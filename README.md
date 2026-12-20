@@ -1,4 +1,4 @@
-# SIMULACRA Recreation for iOS 6
+# SIMULACRA Apps Recreation for iOS 6
 
 Maintained by 049Maya, this is an unofficial, non-commercial collection of native iPhone applications inspired by SIMULACRA.
 
