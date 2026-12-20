@@ -1,0 +1,7 @@
+.theos/
+*.ipa
+.DS_Store
+*.mobileprovision
+*.p12
+*.pem
+*.dSYM/

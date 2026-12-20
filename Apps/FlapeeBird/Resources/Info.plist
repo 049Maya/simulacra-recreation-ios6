@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.github.049maya.flapeebird</string>
+<key>CFBundleExecutable</key><string>FlapeeBird</string>
+<key>CFBundleDisplayName</key><string>Flapee Bird</string>
+<key>UIPrerenderedIcon</key><true/>
+<key>CFBundleIconFiles</key><array>
+  <string>Icon.png</string>
+  <string>Icon@2x.png</string>
+  <string>Icon-Small.png</string>
+  <string>Icon-Small@2x.png</string>
+</array>
+<key>CFBundleIcons</key><dict>
+  <key>CFBundlePrimaryIcon</key><dict>
+    <key>UIPrerenderedIcon</key><true/>
+    <key>CFBundleIconFiles</key><array>
+  <string>Icon.png</string>
+  <string>Icon@2x.png</string>
+  <string>Icon-Small.png</string>
+  <string>Icon-Small@2x.png</string>
+</array>
+  </dict>
+</dict>
+<key>CFBundleName</key><string>FlapeeBird</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>11</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>MinimumOSVersion</key><string>6.0</string>
+<key>UIDeviceFamily</key><array><integer>1</integer></array>
+<key>UIAppFonts</key><array><string>gaegu-bold.ttf</string></array>
+<key>UIStatusBarHidden</key><true/>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+</dict></plist>
