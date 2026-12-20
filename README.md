@@ -1,5 +1,6 @@
-# SIMULACRA Apps Recreation for iOS 6
+# SIMULACRA Apps Recreation for iOS 6 - HIATUS
 
+# ON HIATUS UNTIL FINISHED WITH IOS 15+ 
 Maintained by 049Maya, this is an unofficial, non-commercial collection of native iPhone applications inspired by SIMULACRA.
 
 The project's goal is to preserve individual application experiences on legacy Apple hardware, recreate their original appearance and functionality where possible, and provide independently buildable source code for each port.
